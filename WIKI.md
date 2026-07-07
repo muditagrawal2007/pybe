@@ -1,69 +1,97 @@
-# PyBe MERN App Wiki
+# PyBe Wiki — Past to Future: Learning Python by Doing
 
-## What is PyBe MERN App?
-PyBe is a prototype learning application for Python that uses scenario-driven sessions and interactive concepts to help learners practice reasoning, abstraction, and Python construct generation. It is built as a local MERN-style application with JSON-backed APIs, but does not require a database or authentication for the current prototype.
+## What is PyBe?
+**PyBe** (Python by Evolution) is a prototype learning platform that teaches Python by tracing the *why* behind every algorithm — from the initial human need to the future of computational thinking. Every scenario is rooted in a real situation that led to a programming concept.
 
 ## Key Purpose
-The project is designed to demonstrate a proof-of-concept for a Python learning experience that:
-- Presents curated learning scenarios
-- Guides learners through reasoning and abstraction mapping
-- Generates Python constructs from user interactions
-- Tracks progress and session insights
-- Provides a roadmap of learning goals from V0 through V3
+PyBe is built on one core idea: **algorithms exist because problems existed first.** Instead of memorizing syntax, learners:
+- Encounter a real-world situation
+- Reason through it in natural language
+- Map their thinking to computational abstractions
+- Generate the corresponding Python construct
+- Reflect on *why* that construct was invented
+
+## The PyBe Philosophy
+
+| Concept        | The Initial Need                                  | The Future Algorithm                   |
+| -------------- | ------------------------------------------------- | -------------------------------------- |
+| **Variables**  | Remember one value (bag weight, pocket money)     | Named storage → data-driven programs   |
+| **Conditionals** | Make a decision (rainy day, pass mark)         | if/else → adaptive AI decision trees   |
+| **Loops**      | Repeat without rewriting (chores, reminders)      | for/while → processing millions of records |
+| **Lists**      | Group related items (favorite colors, roll numbers) | Collections → big data pipelines     |
+| **Dictionaries** | Pair keys with values (supplies, scores)       | Key-value stores → databases, APIs     |
+| **Functions**  | Reuse a recipe (discount rule, quiz checker)      | Modular code → microservices, libraries |
+| **Search**     | Find one item in a group (bus stop, name)         | Algorithms → Google, recommendation engines |
+| **Filter**     | Keep matching items (even roll numbers, movies)   | Data filtering → analytics, ML pipelines |
+| **Sets**       | Compare two groups (submitted vs. all students)   | Set theory → graph algorithms, NLP     |
 
 ## Main Features
-- Scenario browser with difficulty, concept, and search filters
-- Interactive learning sessions with conversational prompts
-- Reasoning support, abstraction mapping, prompt scoring, and reflection capture
-- Dashboard with progress, prompt maturity, concept mastery, and misconceptions
-- Roadmap visualization for staged product development
-- Local JSON file storage with seedable sample data
+- **Scenario Browser** — filter by difficulty (Beginner, Explorer, Builder), concept, or keyword search
+- **Learning Session** — submit reasoning, see abstraction mapping, receive AI mentor output, generate Python code, and capture reflection
+- **Prompt Scoring** — get feedback on how well you communicate your intent
+- **Misconception Detection** — identify absolute-thinking traps early
+- **Dashboard** — track concept mastery, session count, prompt maturity, and recent sessions
+- **Roadmap (V0 → V3)** — platform evolution from basic learning to intelligent ecosystem
 
 ## Technology Stack
-- Frontend: React + Vite
-- Backend: Node.js + Express
-- Data storage: Local JSON files (`server/src/data/db.json`)
-- UI: Plain CSS
+| Layer      | Technology          |
+| ---------- | ------------------- |
+| Frontend   | React + Vite        |
+| Backend    | Node.js + Express   |
+| Storage    | Local JSON files (`server/src/data/db.json`) |
+| UI         | Plain CSS           |
 
-## Getting Started
-### Prerequisites
-- Node.js 18+
+## Setup
 
-### Install Dependencies
 ```bash
+# Install dependencies
 npm run installAll
-```
 
-### Configure Environment
-```bash
+# Configure environment
 cp server/.env.example server/.env
-```
 
-### Seed Data
-```bash
+# Seed sample data
 npm run seed
-```
 
-### Run the App
-```bash
+# Run the app
 npm run dev
 ```
 
-Visit:
-- Frontend: http://localhost:5173
-- API: http://localhost:5000/api
+- **Frontend:** http://localhost:5173
+- **API:** http://localhost:5000/api
 
 ## How It Works
-- The frontend loads scenarios, session data, and roadmap details from the backend API.
-- The backend serves static JSON-based data and handles session/analytics routes.
-- Learning interactions are powered by deterministic local logic rather than external AI calls.
+1. The frontend loads scenarios, session data, and roadmap from the backend API.
+2. A learner selects a scenario, reads the context, and submits their reasoning and a prompt.
+3. The backend maps the reasoning to Python abstractions, generates code, scores the prompt, and detects misconceptions.
+4. Results are displayed alongside the learner's history and analytics dashboard.
 
 ## Project Structure
-- `client/` - React application source
-- `server/` - Express API server and data services
-- `server/src/data/` - JSON data storage and seed files
-- `server/src/routes/` - API endpoints for analytics, roadmap, scenarios, and sessions
-- `server/src/services/learningEngine.js` - core learning logic and evaluation services
+```
+pybe/
+├── client/                    # React + Vite frontend
+│   └── src/
+│       ├── main.jsx           # App entry (all components in one file)
+│       └── styles.css         # Plain CSS styling
+├── server/                    # Express API backend
+│   └── src/
+│       ├── data/
+│       │   ├── db.json        # Seed data (scenarios, sessions)
+│       │   ├── roadmap.js     # V0–V3 roadmap definition
+│       │   └── store.js       # JSON file read/write helper
+│       ├── routes/            # API endpoints
+│       │   ├── analytics.js
+│       │   ├── roadmap.js
+│       │   ├── scenarios.js
+│       │   └── sessions.js
+│       ├── services/
+│       │   └── learningEngine.js  # Core learning logic
+│       ├── index.js           # Server entry
+│       └── seed.js            # Data seeding script
+├── package.json               # Root scripts
+├── README.md
+└── WIKI.md
+```
 
 ## Notes
-This app is intentionally minimal and prototype-focused. It is built without authentication, databases, Docker, or external AI keys. The deterministic AI behavior is implemented locally so the app can run fully offline.
+This app is intentionally minimal and prototype-focused. It is built without authentication, databases, Docker, or external AI keys. The deterministic AI behavior is implemented locally so the app can run fully offline. All learning data lives in `server/src/data/db.json` — completely local and portable.

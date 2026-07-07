@@ -3,37 +3,37 @@ const conceptRules = [
     keywords: ['repeat', 'again', 'each', 'every', 'loop'],
     pattern: 'Repetition',
     pythonConcept: 'for / while loops',
-    explanation: 'Your reasoning repeats an action, which maps naturally to loop constructs.'
+    explanation: 'Your reasoning repeats an action — the same need that drove early automation. Loops turn that repetition into concise, executable code.'
   },
   {
     keywords: ['if', 'when', 'unless', 'decide', 'choose', 'condition'],
     pattern: 'Decision making',
     pythonConcept: 'if / elif / else',
-    explanation: 'You are branching based on a condition, which is exactly what conditional statements express.'
+    explanation: 'You are branching based on a condition, just like every decision-making system from ancient oracles to modern AI.'
   },
   {
     keywords: ['list', 'items', 'collection', 'group', 'many'],
     pattern: 'Collection handling',
     pythonConcept: 'lists and dictionaries',
-    explanation: 'You grouped multiple values, so Python collections help store and process them.'
+    explanation: 'You grouped multiple values. Collections were invented the moment humans needed to manage more than one thing at a time.'
   },
   {
     keywords: ['calculate', 'total', 'average', 'sum', 'score', 'cost'],
     pattern: 'Computation',
     pythonConcept: 'variables and arithmetic expressions',
-    explanation: 'You are transforming values into a result, so variables and expressions become useful.'
+    explanation: 'You are transforming values into a result — the same computation that drove the invention of the abacus, the calculator, and every CPU since.'
   },
   {
     keywords: ['step', 'process', 'recipe', 'function', 'reuse'],
     pattern: 'Reusable procedure',
     pythonConcept: 'functions',
-    explanation: 'You described a repeatable process, which maps to a Python function.'
+    explanation: 'You described a repeatable process. Functions are how we package wisdom into reusable units — from ancient cooking recipes to modern APIs.'
   },
   {
     keywords: ['compare', 'match', 'filter', 'find', 'search'],
     pattern: 'Selection and filtering',
     pythonConcept: 'comparisons and list comprehensions',
-    explanation: 'You are narrowing options using rules, which Python can express with comparisons and filters.'
+    explanation: 'You are narrowing options using rules. Selection is the foundation of every search engine, recommendation system, and database query.'
   }
 ];
 
@@ -69,11 +69,11 @@ function generateCode(scenario, maps) {
     return 'temperature = 32\n\nif temperature > 30:\n    print("Take action now")\nelse:\n    print("Keep observing")';
   }
 
-  return `scenario = "${scenario.title.replace(/"/g, '\\"')}"\nreasoning = "Break the situation into clear steps"\nprint(scenario)\nprint(reasoning)`;
+  return `# From your initial reasoning to this Python solution\nscenario = "${scenario.title.replace(/"/g, '\\"')}"\nreasoning = "Break the situation into clear steps"\nprint(scenario)\nprint(reasoning)\n# Every algorithm starts with a human need`;
 }
 
 function explainCode(maps) {
-  return `The code starts from your natural reasoning and turns it into Python structure: ${maps.map((map) => `${map.pattern} becomes ${map.pythonConcept}`).join('; ')}.`;
+  return `Your natural thinking evolved into Python structure: ${maps.map((map) => `${map.pattern} → ${map.pythonConcept}`).join('; ')}. This is the same journey from initial human need to future algorithm — understanding why, not just how.`;
 }
 
 function evaluatePrompt(promptText = '') {
@@ -89,7 +89,7 @@ function evaluatePrompt(promptText = '') {
   else feedback.push('Name the Python concept you think may apply.');
   return {
     score: Math.min(score, 100),
-    feedback: feedback.length ? feedback : ['Strong prompt: it includes context, reasoning, examples, and a Python direction.']
+    feedback: feedback.length ? feedback : ['Strong prompt: you connected context, reasoning, examples, and a Python direction — just like every great algorithm started with a clear question.']
   };
 }
 
@@ -101,8 +101,8 @@ function detectMisconceptions(reasoning = '') {
 }
 
 function masterySignals(maps, promptScore) {
-  const signals = maps.map((map) => `Recognized ${map.pattern.toLowerCase()}`);
-  if (promptScore >= 70) signals.push('Prompt maturity is developing');
+  const signals = maps.map((map) => `Mapped: ${map.pattern.toLowerCase()} → ${map.pythonConcept}`);
+  if (promptScore >= 70) signals.push('You are thinking like an engineer — connecting needs to abstractions');
   return signals;
 }
 
