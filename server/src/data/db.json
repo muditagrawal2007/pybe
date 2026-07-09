@@ -1,7 +1,9 @@
 {
   "scenarios": [
     {
-      "_id": "d8c44fae-ce6f-4a6e-8ae7-2d6361930f99",
+      "_id": "4d60387d-0ba8-4668-8886-8294c54330c9",
+      "order": 1,
+      "phase": 1,
       "title": "Bag Weight Label",
       "difficulty": "Beginner",
       "concepts": [
@@ -17,31 +19,13 @@
       "sampleReasoning": "I only need to remember the bag weight, so I would store it with a clear name.",
       "effectivenessScore": 96,
       "whyThisExists": "Variables were born because humans needed to remember one value and refer to it later by name — from clay tablets tallying grain to Python storing a bag weight.",
-      "createdAt": "2026-07-07T05:25:22.176Z",
-      "updatedAt": "2026-07-07T05:25:22.176Z"
+      "createdAt": "2026-07-07T12:35:15.214Z",
+      "updatedAt": "2026-07-07T12:35:15.214Z"
     },
     {
-      "_id": "9f7b0f7e-8a57-4fee-9892-53d5e3cc93af",
-      "title": "Rainy Day Choice",
-      "difficulty": "Beginner",
-      "concepts": [
-        "conditionals"
-      ],
-      "context": "Before leaving home, a learner checks whether it is raining.",
-      "prompt": "What small decision rule would help the learner decide whether to carry an umbrella?",
-      "objectives": [
-        "Notice one condition",
-        "Choose one action",
-        "Map the rule to if/else"
-      ],
-      "sampleReasoning": "If it is raining, carry an umbrella. Otherwise, leave it at home.",
-      "effectivenessScore": 95,
-      "whyThisExists": "Conditionals exist because every decision has a fork — ancient hunters chose paths based on weather, and computers make the same kind of binary choice today.",
-      "createdAt": "2026-07-07T05:25:22.176Z",
-      "updatedAt": "2026-07-07T05:25:22.176Z"
-    },
-    {
-      "_id": "ba87c2c1-89c4-4a90-9b55-7edc6658ff35",
+      "_id": "640ce232-8bab-4081-ba05-f79a1d9a1651",
+      "order": 2,
+      "phase": 1,
       "title": "Two Snack Prices",
       "difficulty": "Beginner",
       "concepts": [
@@ -58,53 +42,13 @@
       "sampleReasoning": "I would keep the two prices separately and add them to get the total.",
       "effectivenessScore": 94,
       "whyThisExists": "Arithmetic in code exists because trade and measurement are as old as civilisation — every calculator, budget app, and pricing engine still uses the same addition our ancestors used.",
-      "createdAt": "2026-07-07T05:25:22.176Z",
-      "updatedAt": "2026-07-07T05:25:22.176Z"
+      "createdAt": "2026-07-07T12:35:15.215Z",
+      "updatedAt": "2026-07-07T12:35:15.215Z"
     },
     {
-      "_id": "2a386311-2c9d-4b1d-b8d2-fef3687f33e3",
-      "title": "Greeting by Name",
-      "difficulty": "Beginner",
-      "concepts": [
-        "strings",
-        "variables"
-      ],
-      "context": "A classroom screen should greet one learner by name.",
-      "prompt": "What text should the computer remember, and how should it combine that text into a greeting?",
-      "objectives": [
-        "Store text",
-        "Combine text",
-        "Recognize strings"
-      ],
-      "sampleReasoning": "The computer should store the learner name and place it inside a greeting sentence.",
-      "effectivenessScore": 93,
-      "whyThisExists": "Strings exist because text is how humans communicate — from ancient inscriptions to modern chatbots, every programming language needed to handle words.",
-      "createdAt": "2026-07-07T05:25:22.176Z",
-      "updatedAt": "2026-07-07T05:25:22.176Z"
-    },
-    {
-      "_id": "4c8d176e-5e0b-4879-9741-953457ef7913",
-      "title": "Pass Mark Check",
-      "difficulty": "Beginner",
-      "concepts": [
-        "comparisons",
-        "conditionals"
-      ],
-      "context": "A learner receives one test score and wants to know whether it is at least the pass mark.",
-      "prompt": "What comparison would decide if the learner passed?",
-      "objectives": [
-        "Compare two numbers",
-        "Create a yes/no result",
-        "Map comparison to condition"
-      ],
-      "sampleReasoning": "I would compare the score with the pass mark and decide pass if it is high enough.",
-      "effectivenessScore": 92,
-      "whyThisExists": "Comparisons exist because every threshold creates a yes/no boundary — from ancient pass/fail exams to modern grading algorithms, the same logic applies.",
-      "createdAt": "2026-07-07T05:25:22.176Z",
-      "updatedAt": "2026-07-07T05:25:22.176Z"
-    },
-    {
-      "_id": "654a3122-32d7-425f-a4cf-0c2b6249a64b",
+      "_id": "8f1bac75-0646-4dc7-92c7-729e2f933ce2",
+      "order": 3,
+      "phase": 1,
       "title": "Pocket Money Left",
       "difficulty": "Beginner",
       "concepts": [
@@ -121,73 +65,81 @@
       "sampleReasoning": "Start with the original money, subtract the spent amount, and store what remains.",
       "effectivenessScore": 91,
       "whyThisExists": "Subtraction exists because tracking what remains is as old as trade itself — every inventory system and budget tracker still uses it.",
-      "createdAt": "2026-07-07T05:25:22.176Z",
-      "updatedAt": "2026-07-07T05:25:22.176Z"
+      "createdAt": "2026-07-07T12:35:15.215Z",
+      "updatedAt": "2026-07-07T12:35:15.215Z"
     },
     {
-      "_id": "165a6e1b-1fd7-4447-8c8a-9fd577193419",
-      "title": "Favorite Color List",
+      "_id": "92e81d6e-6e8f-402b-876a-85ffbeacba07",
+      "order": 4,
+      "phase": 1,
+      "title": "Greeting by Name",
       "difficulty": "Beginner",
       "concepts": [
-        "lists"
+        "strings",
+        "variables"
       ],
-      "context": "Three friends each say their favorite color.",
-      "prompt": "How would you keep all three colors together instead of making separate notes?",
+      "context": "A classroom screen should greet one learner by name.",
+      "prompt": "What text should the computer remember, and how should it combine that text into a greeting?",
       "objectives": [
-        "Group related values",
-        "Recognize a collection",
-        "Map grouping to a list"
+        "Store text",
+        "Combine text",
+        "Recognize strings"
       ],
-      "sampleReasoning": "Since all values are colors, I would keep them together in one list.",
-      "effectivenessScore": 90,
-      "whyThisExists": "Lists were born because a single variable can only hold one thing — the moment people needed to group items, collections became inevitable.",
-      "createdAt": "2026-07-07T05:25:22.176Z",
-      "updatedAt": "2026-07-07T05:25:22.176Z"
+      "sampleReasoning": "The computer should store the learner name and place it inside a greeting sentence.",
+      "effectivenessScore": 93,
+      "whyThisExists": "Strings exist because text is how humans communicate — from ancient inscriptions to modern chatbots, every programming language needed to handle words.",
+      "createdAt": "2026-07-07T12:35:15.215Z",
+      "updatedAt": "2026-07-07T12:35:15.215Z"
     },
     {
-      "_id": "357d3460-1bf3-420b-95b5-64197eef9c7e",
-      "title": "First Item in a Bag",
+      "_id": "4ab3b82e-a1ce-4b7f-a84a-3eff23436648",
+      "order": 5,
+      "phase": 2,
+      "title": "Rainy Day Choice",
       "difficulty": "Beginner",
       "concepts": [
-        "lists",
-        "indexing"
+        "conditionals"
       ],
-      "context": "A bag contains a pencil, eraser, and ruler in that order.",
-      "prompt": "How would you ask for only the first item?",
+      "context": "Before leaving home, a learner checks whether it is raining.",
+      "prompt": "What small decision rule would help the learner decide whether to carry an umbrella?",
       "objectives": [
-        "Notice order",
-        "Pick one position",
-        "Connect position to indexing"
+        "Notice one condition",
+        "Choose one action",
+        "Map the rule to if/else"
       ],
-      "sampleReasoning": "The first item is based on its position in the ordered group.",
-      "effectivenessScore": 89,
-      "whyThisExists": "Indexing exists because order matters — the first, second, or last position has meaning, from ancient queues to modern array access.",
-      "createdAt": "2026-07-07T05:25:22.176Z",
-      "updatedAt": "2026-07-07T05:25:22.176Z"
+      "sampleReasoning": "If it is raining, carry an umbrella. Otherwise, leave it at home.",
+      "effectivenessScore": 95,
+      "whyThisExists": "Conditionals exist because every decision has a fork — ancient hunters chose paths based on weather, and computers make the same kind of binary choice today.",
+      "createdAt": "2026-07-07T12:35:15.215Z",
+      "updatedAt": "2026-07-07T12:35:15.215Z"
     },
     {
-      "_id": "08607eb6-9983-42f7-8b6c-c8ef2d391bed",
-      "title": "Attendance Count",
+      "_id": "4568718e-29d7-45ce-b093-68d103e21d48",
+      "order": 6,
+      "phase": 2,
+      "title": "Pass Mark Check",
       "difficulty": "Beginner",
       "concepts": [
-        "counting",
-        "lists"
+        "comparisons",
+        "conditionals"
       ],
-      "context": "A teacher has a short list of students present today.",
-      "prompt": "What question would help you find how many students are present?",
+      "context": "A learner receives one test score and wants to know whether it is at least the pass mark.",
+      "prompt": "What comparison would decide if the learner passed?",
       "objectives": [
-        "Recognize a group",
-        "Ask for its size",
-        "Connect size to length"
+        "Compare two numbers",
+        "Create a yes/no result",
+        "Map comparison to condition"
       ],
-      "sampleReasoning": "I would count how many names are in the present-students list.",
-      "effectivenessScore": 88,
-      "whyThisExists": "Length and counting are the first questions we ask about any group — census takers 5000 years ago needed this just as much as Python developers do today.",
-      "createdAt": "2026-07-07T05:25:22.176Z",
-      "updatedAt": "2026-07-07T05:25:22.176Z"
+      "sampleReasoning": "I would compare the score with the pass mark and decide pass if it is high enough.",
+      "effectivenessScore": 92,
+      "whyThisExists": "Comparisons exist because every threshold creates a yes/no boundary — from ancient pass/fail exams to modern grading algorithms, the same logic applies.",
+      "createdAt": "2026-07-07T12:35:15.215Z",
+      "updatedAt": "2026-07-07T12:35:15.215Z"
     },
     {
-      "_id": "f34156c9-f967-4cfd-a23c-e675925d756f",
+      "_id": "a9f2d390-92b4-47c4-b229-4f0e00ecf7aa",
+      "order": 7,
+      "phase": 2,
       "title": "Temperature Message",
       "difficulty": "Beginner",
       "concepts": [
@@ -204,11 +156,81 @@
       "sampleReasoning": "If the temperature is above the threshold, show Hot; otherwise show Comfortable.",
       "effectivenessScore": 87,
       "whyThisExists": "Threshold-based decisions are everywhere — from thermostats to spam filters — because the real world rarely fits clean categories.",
-      "createdAt": "2026-07-07T05:25:22.176Z",
-      "updatedAt": "2026-07-07T05:25:22.176Z"
+      "createdAt": "2026-07-07T12:35:15.215Z",
+      "updatedAt": "2026-07-07T12:35:15.215Z"
     },
     {
-      "_id": "e73e3cdb-7980-4314-bea8-78b4e95280ef",
+      "_id": "9946ed30-61f0-40b8-8a56-3a39bd3bcd25",
+      "order": 8,
+      "phase": 2,
+      "title": "Favorite Color List",
+      "difficulty": "Beginner",
+      "concepts": [
+        "lists"
+      ],
+      "context": "Three friends each say their favorite color.",
+      "prompt": "How would you keep all three colors together instead of making separate notes?",
+      "objectives": [
+        "Group related values",
+        "Recognize a collection",
+        "Map grouping to a list"
+      ],
+      "sampleReasoning": "Since all values are colors, I would keep them together in one list.",
+      "effectivenessScore": 90,
+      "whyThisExists": "Lists were born because a single variable can only hold one thing — the moment people needed to group items, collections became inevitable.",
+      "createdAt": "2026-07-07T12:35:15.215Z",
+      "updatedAt": "2026-07-07T12:35:15.215Z"
+    },
+    {
+      "_id": "25e98b5d-bd67-4807-a5b8-5194584679c6",
+      "order": 9,
+      "phase": 3,
+      "title": "First Item in a Bag",
+      "difficulty": "Beginner",
+      "concepts": [
+        "lists",
+        "indexing"
+      ],
+      "context": "A bag contains a pencil, eraser, and ruler in that order.",
+      "prompt": "How would you ask for only the first item?",
+      "objectives": [
+        "Notice order",
+        "Pick one position",
+        "Connect position to indexing"
+      ],
+      "sampleReasoning": "The first item is based on its position in the ordered group.",
+      "effectivenessScore": 89,
+      "whyThisExists": "Indexing exists because order matters — the first, second, or last position has meaning, from ancient queues to modern array access.",
+      "createdAt": "2026-07-07T12:35:15.215Z",
+      "updatedAt": "2026-07-07T12:35:15.215Z"
+    },
+    {
+      "_id": "af86d565-77fd-45fd-8467-4a3a425c7993",
+      "order": 10,
+      "phase": 3,
+      "title": "Attendance Count",
+      "difficulty": "Beginner",
+      "concepts": [
+        "counting",
+        "lists"
+      ],
+      "context": "A teacher has a short list of students present today.",
+      "prompt": "What question would help you find how many students are present?",
+      "objectives": [
+        "Recognize a group",
+        "Ask for its size",
+        "Connect size to length"
+      ],
+      "sampleReasoning": "I would count how many names are in the present-students list.",
+      "effectivenessScore": 88,
+      "whyThisExists": "Length and counting are the first questions we ask about any group — census takers 5000 years ago needed this just as much as Python developers do today.",
+      "createdAt": "2026-07-07T12:35:15.215Z",
+      "updatedAt": "2026-07-07T12:35:15.215Z"
+    },
+    {
+      "_id": "aca4fa90-a43c-46b8-a8ac-72e911409dbe",
+      "order": 11,
+      "phase": 3,
       "title": "Water Bottle Reminder",
       "difficulty": "Explorer",
       "concepts": [
@@ -224,32 +246,13 @@
       "sampleReasoning": "For every break, show the same water reminder.",
       "effectivenessScore": 96,
       "whyThisExists": "Loops exist because writing the same instruction ten times is wasteful — and computers never get tired of repetition, making them perfect for the job.",
-      "createdAt": "2026-07-07T05:25:22.176Z",
-      "updatedAt": "2026-07-07T05:25:22.176Z"
+      "createdAt": "2026-07-07T12:35:15.215Z",
+      "updatedAt": "2026-07-07T12:35:15.215Z"
     },
     {
-      "_id": "f998120d-0fd8-434f-a412-3d9ea14fbb0c",
-      "title": "Find the Longest Pencil",
-      "difficulty": "Explorer",
-      "concepts": [
-        "loops",
-        "comparisons"
-      ],
-      "context": "A learner has several pencil lengths and wants to know which one is longest.",
-      "prompt": "What small comparison would you repeat as you look through the lengths?",
-      "objectives": [
-        "Keep current best",
-        "Compare one item at a time",
-        "Update when larger"
-      ],
-      "sampleReasoning": "Start with one pencil as the longest, then compare each next pencil against it.",
-      "effectivenessScore": 95,
-      "whyThisExists": "The \"keep the best so far\" pattern is the seed of every optimization algorithm — from finding the longest pencil to Google Maps finding the shortest route.",
-      "createdAt": "2026-07-07T05:25:22.176Z",
-      "updatedAt": "2026-07-07T05:25:22.176Z"
-    },
-    {
-      "_id": "9c9e7ba8-9228-4fa5-8a6b-168db5f65283",
+      "_id": "cba1356b-f4c2-435e-a911-bb6adc6a8a3e",
+      "order": 12,
+      "phase": 3,
       "title": "Clean Chore Checklist",
       "difficulty": "Explorer",
       "concepts": [
@@ -266,52 +269,36 @@
       "sampleReasoning": "Put chores in a list and handle each chore one by one.",
       "effectivenessScore": 94,
       "whyThisExists": "Processing every item in a collection is the foundation of batch data work — factory assembly lines and big data pipelines both use this same loop structure.",
-      "createdAt": "2026-07-07T05:25:22.176Z",
-      "updatedAt": "2026-07-07T05:25:22.176Z"
+      "createdAt": "2026-07-07T12:35:15.215Z",
+      "updatedAt": "2026-07-07T12:35:15.215Z"
     },
     {
-      "_id": "af97b2d3-a4c2-4071-89d7-2af1de3c6423",
-      "title": "Movie Age Filter",
+      "_id": "278ddba8-41c3-40ca-9977-f3331760d657",
+      "order": 13,
+      "phase": 3,
+      "title": "Find the Longest Pencil",
       "difficulty": "Explorer",
       "concepts": [
-        "filtering",
-        "conditionals"
+        "loops",
+        "comparisons"
       ],
-      "context": "A movie app has a list of films, each with a minimum age.",
-      "prompt": "What rule would decide which movies a 12-year-old can see?",
+      "context": "A learner has several pencil lengths and wants to know which one is longest.",
+      "prompt": "What small comparison would you repeat as you look through the lengths?",
       "objectives": [
-        "Check one item rule",
-        "Keep allowed items",
-        "Map rule to filtering"
+        "Keep current best",
+        "Compare one item at a time",
+        "Update when larger"
       ],
-      "sampleReasoning": "For each movie, keep it only if the learner age is at least the minimum age.",
-      "effectivenessScore": 93,
-      "whyThisExists": "Filtering exists because from any large group, we only want the ones that match a rule — it is how search engines, recommendation systems, and databases all work.",
-      "createdAt": "2026-07-07T05:25:22.176Z",
-      "updatedAt": "2026-07-07T05:25:22.176Z"
+      "sampleReasoning": "Start with one pencil as the longest, then compare each next pencil against it.",
+      "effectivenessScore": 95,
+      "whyThisExists": "The \"keep the best so far\" pattern is the seed of every optimization algorithm — from finding the longest pencil to Google Maps finding the shortest route.",
+      "createdAt": "2026-07-07T12:35:15.215Z",
+      "updatedAt": "2026-07-07T12:35:15.215Z"
     },
     {
-      "_id": "9755490e-bed2-4781-ab72-1f055d3d16e2",
-      "title": "Classroom Supply Lookup",
-      "difficulty": "Explorer",
-      "concepts": [
-        "dictionaries"
-      ],
-      "context": "A class monitor tracks how many chalk pieces, markers, and notebooks are available.",
-      "prompt": "How would you store each supply name with its count?",
-      "objectives": [
-        "Pair names with values",
-        "Look up by name",
-        "Map pairs to a dictionary"
-      ],
-      "sampleReasoning": "Each supply has a count, so I would store supply names as keys with counts as values.",
-      "effectivenessScore": 92,
-      "whyThisExists": "Dictionaries were invented because looking up by name is far faster than scanning a list — from ancient library catalogs to modern Redis, key-value is universal.",
-      "createdAt": "2026-07-07T05:25:22.176Z",
-      "updatedAt": "2026-07-07T05:25:22.176Z"
-    },
-    {
-      "_id": "7d578f1b-23a3-4fa3-b976-8cbbafb65b60",
+      "_id": "1099c8ce-b74d-4d1e-9ae7-3e307a4be700",
+      "order": 14,
+      "phase": 4,
       "title": "Bus Stop Search",
       "difficulty": "Explorer",
       "concepts": [
@@ -328,11 +315,13 @@
       "sampleReasoning": "Look at each stop and compare it with the stop I want.",
       "effectivenessScore": 91,
       "whyThisExists": "Search is the oldest algorithmic problem — finding one thing among many is what turned linear scans into binary search, hash lookups, and Google's index.",
-      "createdAt": "2026-07-07T05:25:22.176Z",
-      "updatedAt": "2026-07-07T05:25:22.176Z"
+      "createdAt": "2026-07-07T12:35:15.215Z",
+      "updatedAt": "2026-07-07T12:35:15.215Z"
     },
     {
-      "_id": "2181769c-585b-4f35-a237-4a414c785d66",
+      "_id": "1e0e4492-164e-4c74-9c4c-dd16fbe14a94",
+      "order": 15,
+      "phase": 4,
       "title": "Average Practice Score",
       "difficulty": "Explorer",
       "concepts": [
@@ -349,32 +338,36 @@
       "sampleReasoning": "Find the total of all scores, count how many scores there are, then divide.",
       "effectivenessScore": 90,
       "whyThisExists": "Averages exist because a single summary number tells us more than a dozen raw values — statistics was born from this same need to reduce complexity.",
-      "createdAt": "2026-07-07T05:25:22.176Z",
-      "updatedAt": "2026-07-07T05:25:22.176Z"
+      "createdAt": "2026-07-07T12:35:15.215Z",
+      "updatedAt": "2026-07-07T12:35:15.215Z"
     },
     {
-      "_id": "8a4ae2c7-2657-4f04-9fdf-05ca93004c12",
-      "title": "Separate Even Roll Numbers",
+      "_id": "21a236b7-ab19-4c44-bc03-bc9fd2fd62fa",
+      "order": 16,
+      "phase": 4,
+      "title": "Movie Age Filter",
       "difficulty": "Explorer",
       "concepts": [
-        "modulo",
-        "filtering"
+        "filtering",
+        "conditionals"
       ],
-      "context": "A class list has roll numbers, and the teacher wants only even-numbered students for Team A.",
-      "prompt": "What small test tells you whether a roll number is even?",
+      "context": "A movie app has a list of films, each with a minimum age.",
+      "prompt": "What rule would decide which movies a 12-year-old can see?",
       "objectives": [
-        "Test divisibility by two",
-        "Keep matching numbers",
-        "Connect remainder to modulo"
+        "Check one item rule",
+        "Keep allowed items",
+        "Map rule to filtering"
       ],
-      "sampleReasoning": "A roll number is even if dividing by two leaves no remainder.",
-      "effectivenessScore": 89,
-      "whyThisExists": "Modulo exists because divisibility patterns reveal hidden structure in data — from ancient calendars (leap years) to modern load balancers (round-robin).",
-      "createdAt": "2026-07-07T05:25:22.176Z",
-      "updatedAt": "2026-07-07T05:25:22.176Z"
+      "sampleReasoning": "For each movie, keep it only if the learner age is at least the minimum age.",
+      "effectivenessScore": 93,
+      "whyThisExists": "Filtering exists because from any large group, we only want the ones that match a rule — it is how search engines, recommendation systems, and databases all work.",
+      "createdAt": "2026-07-07T12:35:15.215Z",
+      "updatedAt": "2026-07-07T12:35:15.215Z"
     },
     {
-      "_id": "bbe1cd44-afbb-46ad-ab22-20d12a8cbb33",
+      "_id": "86c73e18-d09e-4945-ad62-d2723291ae1e",
+      "order": 17,
+      "phase": 4,
       "title": "Capitalize Name Tags",
       "difficulty": "Explorer",
       "concepts": [
@@ -391,11 +384,58 @@
       "sampleReasoning": "For each name, convert it to title case before printing the tag.",
       "effectivenessScore": 88,
       "whyThisExists": "Text transformation at scale is why every language has string methods — cleaning messy human input into structured data is a universal need.",
-      "createdAt": "2026-07-07T05:25:22.176Z",
-      "updatedAt": "2026-07-07T05:25:22.176Z"
+      "createdAt": "2026-07-07T12:35:15.215Z",
+      "updatedAt": "2026-07-07T12:35:15.215Z"
     },
     {
-      "_id": "43a1b50b-cba1-460a-95df-81709b9cbd0b",
+      "_id": "d8e1afde-7314-4006-9fda-de0360234782",
+      "order": 18,
+      "phase": 4,
+      "title": "Separate Even Roll Numbers",
+      "difficulty": "Explorer",
+      "concepts": [
+        "modulo",
+        "filtering"
+      ],
+      "context": "A class list has roll numbers, and the teacher wants only even-numbered students for Team A.",
+      "prompt": "What small test tells you whether a roll number is even?",
+      "objectives": [
+        "Test divisibility by two",
+        "Keep matching numbers",
+        "Connect remainder to modulo"
+      ],
+      "sampleReasoning": "A roll number is even if dividing by two leaves no remainder.",
+      "effectivenessScore": 89,
+      "whyThisExists": "Modulo exists because divisibility patterns reveal hidden structure in data — from ancient calendars (leap years) to modern load balancers (round-robin).",
+      "createdAt": "2026-07-07T12:35:15.215Z",
+      "updatedAt": "2026-07-07T12:35:15.215Z"
+    },
+    {
+      "_id": "f40830ca-8edb-4405-aec4-67256cd05c7e",
+      "order": 19,
+      "phase": 5,
+      "title": "Classroom Supply Lookup",
+      "difficulty": "Explorer",
+      "concepts": [
+        "dictionaries"
+      ],
+      "context": "A class monitor tracks how many chalk pieces, markers, and notebooks are available.",
+      "prompt": "How would you store each supply name with its count?",
+      "objectives": [
+        "Pair names with values",
+        "Look up by name",
+        "Map pairs to a dictionary"
+      ],
+      "sampleReasoning": "Each supply has a count, so I would store supply names as keys with counts as values.",
+      "effectivenessScore": 92,
+      "whyThisExists": "Dictionaries were invented because looking up by name is far faster than scanning a list — from ancient library catalogs to modern Redis, key-value is universal.",
+      "createdAt": "2026-07-07T12:35:15.215Z",
+      "updatedAt": "2026-07-07T12:35:15.215Z"
+    },
+    {
+      "_id": "d4e98197-c73d-411e-a6e8-d0b763280580",
+      "order": 20,
+      "phase": 5,
       "title": "Find Missing Homework",
       "difficulty": "Explorer",
       "concepts": [
@@ -412,11 +452,13 @@
       "sampleReasoning": "Take everyone in the class and remove the students who submitted.",
       "effectivenessScore": 87,
       "whyThisExists": "Set operations exist because the difference between two groups often holds the answer — Venn diagrams, database joins, and anomaly detection all use this idea.",
-      "createdAt": "2026-07-07T05:25:22.176Z",
-      "updatedAt": "2026-07-07T05:25:22.176Z"
+      "createdAt": "2026-07-07T12:35:15.215Z",
+      "updatedAt": "2026-07-07T12:35:15.215Z"
     },
     {
-      "_id": "73df80b4-9da1-48d7-8d6f-b8e7add991fa",
+      "_id": "05c678e1-e1d7-40fd-9736-033e39d49d87",
+      "order": 21,
+      "phase": 5,
       "title": "Reusable Discount Rule",
       "difficulty": "Builder",
       "concepts": [
@@ -433,11 +475,13 @@
       "sampleReasoning": "The helper needs the bill amount and should return the final price after applying the rule.",
       "effectivenessScore": 96,
       "whyThisExists": "Functions exist because repeating the same logic is error-prone — package it once, name it, and reuse it everywhere. This is how every software library was born.",
-      "createdAt": "2026-07-07T05:25:22.176Z",
-      "updatedAt": "2026-07-07T05:25:22.176Z"
+      "createdAt": "2026-07-07T12:35:15.215Z",
+      "updatedAt": "2026-07-07T12:35:15.215Z"
     },
     {
-      "_id": "c025c982-e382-4322-86a0-9533123db1e2",
+      "_id": "8c9d1bd6-3f19-49a2-a30a-2dbf641d2f8e",
+      "order": 22,
+      "phase": 5,
       "title": "Mini Quiz Checker",
       "difficulty": "Builder",
       "concepts": [
@@ -454,11 +498,13 @@
       "sampleReasoning": "Compare the learner answer with the correct answer and return whether they match.",
       "effectivenessScore": 95,
       "whyThisExists": "Encapsulation exists because a question + answer is a unit that should stand alone — this is the seed of every API, microservice, and modular system.",
-      "createdAt": "2026-07-07T05:25:22.176Z",
-      "updatedAt": "2026-07-07T05:25:22.176Z"
+      "createdAt": "2026-07-07T12:35:15.215Z",
+      "updatedAt": "2026-07-07T12:35:15.215Z"
     },
     {
-      "_id": "871dc8ac-41d5-4c3b-b402-20923a4b8fae",
+      "_id": "bb66ffd0-06cd-4dac-9c7a-c4e6726f5a93",
+      "order": 23,
+      "phase": 5,
       "title": "Step Counter Function",
       "difficulty": "Builder",
       "concepts": [
@@ -475,11 +521,13 @@
       "sampleReasoning": "The function should take step counts, add them, and give back the total.",
       "effectivenessScore": 94,
       "whyThisExists": "Aggregation functions exist because summing a list is a universal need — from ancient abacus calculations to modern MapReduce pipelines.",
-      "createdAt": "2026-07-07T05:25:22.176Z",
-      "updatedAt": "2026-07-07T05:25:22.176Z"
+      "createdAt": "2026-07-07T12:35:15.215Z",
+      "updatedAt": "2026-07-07T12:35:15.215Z"
     },
     {
-      "_id": "201d70d3-4e6e-4444-8727-0b79a44edba3",
+      "_id": "e553a5fb-3f53-4402-9717-f6c13a8fd84d",
+      "order": 24,
+      "phase": 6,
       "title": "Safe Username Maker",
       "difficulty": "Builder",
       "concepts": [
@@ -496,32 +544,13 @@
       "sampleReasoning": "Make the name lowercase and remove spaces so it can be used as a username.",
       "effectivenessScore": 93,
       "whyThisExists": "Data normalization exists because messy human input must become clean, predictable output — every form, API, and database relies on this principle.",
-      "createdAt": "2026-07-07T05:25:22.176Z",
-      "updatedAt": "2026-07-07T05:25:22.176Z"
+      "createdAt": "2026-07-07T12:35:15.215Z",
+      "updatedAt": "2026-07-07T12:35:15.215Z"
     },
     {
-      "_id": "d90910ff-0f82-4e0d-95c7-cbb686e2ea58",
-      "title": "Retry Until Valid",
-      "difficulty": "Builder",
-      "concepts": [
-        "while loops",
-        "validation"
-      ],
-      "context": "A form should keep asking until the learner enters a positive number.",
-      "prompt": "What condition tells the program to keep asking?",
-      "objectives": [
-        "Define valid input",
-        "Repeat while invalid",
-        "Stop after valid value"
-      ],
-      "sampleReasoning": "Keep asking while the number is not positive, then stop once it is valid.",
-      "effectivenessScore": 92,
-      "whyThisExists": "Validation loops exist because bad input is inevitable — robustness means asking again until you get what you need, from login prompts to sensor calibration.",
-      "createdAt": "2026-07-07T05:25:22.176Z",
-      "updatedAt": "2026-07-07T05:25:22.176Z"
-    },
-    {
-      "_id": "62c05022-170c-4660-860c-835d9953427f",
+      "_id": "e7326625-ab3b-4883-8782-72140c0d92e2",
+      "order": 25,
+      "phase": 6,
       "title": "Simple Score Report",
       "difficulty": "Builder",
       "concepts": [
@@ -538,11 +567,13 @@
       "sampleReasoning": "Return a dictionary with the learner name and score as labeled values.",
       "effectivenessScore": 91,
       "whyThisExists": "Structured return values exist because one number rarely tells the whole story — this is why JSON, XML, and every data format labels its fields.",
-      "createdAt": "2026-07-07T05:25:22.176Z",
-      "updatedAt": "2026-07-07T05:25:22.176Z"
+      "createdAt": "2026-07-07T12:35:15.215Z",
+      "updatedAt": "2026-07-07T12:35:15.215Z"
     },
     {
-      "_id": "032f82a3-0339-4341-8573-43c6a02e0caa",
+      "_id": "fc81e3ce-1ff3-43cb-8e7c-8b5fa7a47093",
+      "order": 26,
+      "phase": 6,
       "title": "Task Status Updater",
       "difficulty": "Builder",
       "concepts": [
@@ -559,11 +590,36 @@
       "sampleReasoning": "Find the task by name and change its status from pending to done.",
       "effectivenessScore": 90,
       "whyThisExists": "Mutation exists because data is not static — updating state is how programs respond to the real world, from to-do apps to real-time trading systems.",
-      "createdAt": "2026-07-07T05:25:22.176Z",
-      "updatedAt": "2026-07-07T05:25:22.176Z"
+      "createdAt": "2026-07-07T12:35:15.215Z",
+      "updatedAt": "2026-07-07T12:35:15.215Z"
     },
     {
-      "_id": "2e3dd03c-d0a4-4ecc-96c9-46887d90efce",
+      "_id": "02398c94-20ba-4a08-ab52-7de9d914d415",
+      "order": 27,
+      "phase": 6,
+      "title": "Retry Until Valid",
+      "difficulty": "Builder",
+      "concepts": [
+        "while loops",
+        "validation"
+      ],
+      "context": "A form should keep asking until the learner enters a positive number.",
+      "prompt": "What condition tells the program to keep asking?",
+      "objectives": [
+        "Define valid input",
+        "Repeat while invalid",
+        "Stop after valid value"
+      ],
+      "sampleReasoning": "Keep asking while the number is not positive, then stop once it is valid.",
+      "effectivenessScore": 92,
+      "whyThisExists": "Validation loops exist because bad input is inevitable — robustness means asking again until you get what you need, from login prompts to sensor calibration.",
+      "createdAt": "2026-07-07T12:35:15.215Z",
+      "updatedAt": "2026-07-07T12:35:15.215Z"
+    },
+    {
+      "_id": "d1231a87-afb6-4945-8e01-3a3184739844",
+      "order": 28,
+      "phase": 6,
       "title": "Small Receipt Builder",
       "difficulty": "Builder",
       "concepts": [
@@ -580,32 +636,13 @@
       "sampleReasoning": "Combine the item name and price into one clear sentence.",
       "effectivenessScore": 89,
       "whyThisExists": "Formatting exists because raw data and human-readable output are two different things — every UI, report, and invoice applies this same transformation.",
-      "createdAt": "2026-07-07T05:25:22.176Z",
-      "updatedAt": "2026-07-07T05:25:22.176Z"
+      "createdAt": "2026-07-07T12:35:15.215Z",
+      "updatedAt": "2026-07-07T12:35:15.215Z"
     },
     {
-      "_id": "93c07f6b-49b6-4249-ade1-047574bb1973",
-      "title": "Choose Next Scenario",
-      "difficulty": "Builder",
-      "concepts": [
-        "conditionals",
-        "adaptive logic"
-      ],
-      "context": "PyBe wants to choose an easier or harder next scenario based on one score.",
-      "prompt": "What simple score rule could decide the next difficulty?",
-      "objectives": [
-        "Set score thresholds",
-        "Branch by score",
-        "Return next level"
-      ],
-      "sampleReasoning": "If the score is high choose harder, if low choose easier, otherwise stay similar.",
-      "effectivenessScore": 88,
-      "whyThisExists": "Adaptive logic exists because one-size-fits-all paths don't work — from personalized learning to Netflix recommendations, branching by user signals is everywhere.",
-      "createdAt": "2026-07-07T05:25:22.176Z",
-      "updatedAt": "2026-07-07T05:25:22.176Z"
-    },
-    {
-      "_id": "26439255-c784-4cf8-b4af-0d5e7869b030",
+      "_id": "5685f444-5c3a-488e-8182-91d44aaee819",
+      "order": 29,
+      "phase": 6,
       "title": "Reflection Keyword Finder",
       "difficulty": "Builder",
       "concepts": [
@@ -622,196 +659,575 @@
       "sampleReasoning": "Look for words like confused or stuck and flag the reflection if they appear.",
       "effectivenessScore": 87,
       "whyThisExists": "Keyword detection exists because machines can scan what humans write and surface what matters — from spell-check to sentiment analysis, text search powers it all.",
-      "createdAt": "2026-07-07T05:25:22.176Z",
-      "updatedAt": "2026-07-07T05:25:22.176Z"
+      "createdAt": "2026-07-07T12:35:15.215Z",
+      "updatedAt": "2026-07-07T12:35:15.215Z"
+    },
+    {
+      "_id": "3d9e511a-4828-4c28-8fc0-e4fe1b8a82ec",
+      "order": 30,
+      "phase": 6,
+      "title": "Choose Next Scenario",
+      "difficulty": "Builder",
+      "concepts": [
+        "conditionals",
+        "adaptive logic"
+      ],
+      "context": "PyBe wants to choose an easier or harder next scenario based on one score.",
+      "prompt": "What simple score rule could decide the next difficulty?",
+      "objectives": [
+        "Set score thresholds",
+        "Branch by score",
+        "Return next level"
+      ],
+      "sampleReasoning": "If the score is high choose harder, if low choose easier, otherwise stay similar.",
+      "effectivenessScore": 88,
+      "whyThisExists": "Adaptive logic exists because one-size-fits-all paths don't work — from personalized learning to Netflix recommendations, branching by user signals is everywhere.",
+      "createdAt": "2026-07-07T12:35:15.215Z",
+      "updatedAt": "2026-07-07T12:35:15.215Z"
+    },
+    {
+      "_id": "9ed6cb67-aaff-4a50-9571-44ea2656dd73",
+      "order": 31,
+      "phase": 7,
+      "title": "Student Class Blueprint",
+      "difficulty": "Builder",
+      "concepts": [
+        "classes",
+        "objects",
+        "oop"
+      ],
+      "context": "A school needs to store each student name and grade together as one logical unit.",
+      "prompt": "How would you create a blueprint that describes what a student is — their name and grade — and then create specific students from it?",
+      "objectives": [
+        "Define a class as a blueprint",
+        "Create instances (objects)",
+        "Access instance attributes"
+      ],
+      "sampleReasoning": "A class defines the structure of a student, and each real student is an object created from that class with their own name and grade.",
+      "effectivenessScore": 95,
+      "whyThisExists": "Classes exist because real-world things are not just scattered values — a student is not a name and a grade separately; they are a single entity with properties, just as ancient tax rolls recorded person and payment together.",
+      "createdAt": "2026-07-07T12:35:15.215Z",
+      "updatedAt": "2026-07-07T12:35:15.215Z"
+    },
+    {
+      "_id": "2adfab6c-3a5f-4ed5-945c-4d499b14146d",
+      "order": 32,
+      "phase": 7,
+      "title": "Teacher Inherits Staff Traits",
+      "difficulty": "Builder",
+      "concepts": [
+        "inheritance",
+        "classes",
+        "oop"
+      ],
+      "context": "A school has staff members (all have an ID and department) and teachers are a special kind of staff who also have a subject.",
+      "prompt": "How would you design this so you don't write the ID and department logic twice — once for staff and once for teachers?",
+      "objectives": [
+        "Identify shared parent traits",
+        "Extend parent with child specifics",
+        "Model is-a relationship"
+      ],
+      "sampleReasoning": "All staff share ID and department, so a base Staff class holds those. Teacher extends Staff to add subject without repeating what staff already defines.",
+      "effectivenessScore": 93,
+      "whyThisExists": "Inheritance exists because the real world is hierarchical — a teacher is a staff member, a car is a vehicle — and repeating shared traits wastes effort and invites bugs.",
+      "createdAt": "2026-07-07T12:35:15.215Z",
+      "updatedAt": "2026-07-07T12:35:15.215Z"
+    },
+    {
+      "_id": "4a64ff57-3512-41ba-9025-55a661d32e61",
+      "order": 33,
+      "phase": 7,
+      "title": "Divide By Zero Guard",
+      "difficulty": "Builder",
+      "concepts": [
+        "exception handling",
+        "try-except",
+        "validation"
+      ],
+      "context": "A calculator app asks the user for two numbers and divides them — but the user might enter zero as the second number.",
+      "prompt": "What could go wrong with division by zero, and how would you protect the program from crashing?",
+      "objectives": [
+        "Identify risky operation",
+        "Use try/except to catch error",
+        "Provide fallback behaviour"
+      ],
+      "sampleReasoning": "Division by zero crashes the program, so I wrap the division in a try block and catch the exception to show a friendly message instead.",
+      "effectivenessScore": 94,
+      "whyThisExists": "Exception handling exists because programs cannot predict every possible input or failure — from ancient mechanical calculators jamming on bad input to modern servers catching 500 errors, graceful failure is essential.",
+      "createdAt": "2026-07-07T12:35:15.215Z",
+      "updatedAt": "2026-07-07T12:35:15.215Z"
+    },
+    {
+      "_id": "54d97620-d294-44fa-872d-498d900d63ce",
+      "order": 34,
+      "phase": 7,
+      "title": "Diary Entry Saver",
+      "difficulty": "Builder",
+      "concepts": [
+        "file io",
+        "file input output",
+        "persistence"
+      ],
+      "context": "A learner writes a short diary entry in PyBe and wants it saved so they can read it again tomorrow.",
+      "prompt": "Where would the diary text live after the program ends, and what two operations would you need?",
+      "objectives": [
+        "Write text to a file",
+        "Read text back from a file",
+        "Understand persistence beyond program run"
+      ],
+      "sampleReasoning": "The diary text needs to be saved to a file on disk using write, then read back from that file using read when the learner returns.",
+      "effectivenessScore": 92,
+      "whyThisExists": "File I/O exists because everything a program creates would vanish when power is lost — from clay tablets preserving Sumerian trade to SSDs storing today's databases, persistence is what makes data outlast the program.",
+      "createdAt": "2026-07-07T12:35:15.215Z",
+      "updatedAt": "2026-07-07T12:35:15.215Z"
+    },
+    {
+      "_id": "12039bee-8b6f-4978-8fa5-2ccd1311dd76",
+      "order": 35,
+      "phase": 7,
+      "title": "Countdown Puzzle",
+      "difficulty": "Builder",
+      "concepts": [
+        "recursion",
+        "functions"
+      ],
+      "context": "A puzzle asks: \"How many ways can you arrange 3 books on a shelf?\" Each arrangement is built by placing one book, then arranging the remaining ones the same way.",
+      "prompt": "What pattern do you notice about the problem? It asks for arrangements of 3 books, but solving it depends on arranging 2 books first. What solves the smallest case?",
+      "objectives": [
+        "Spot self-similar pattern",
+        "Identify base case (smallest problem)",
+        "Define recursive step (call self with smaller input)"
+      ],
+      "sampleReasoning": "Arranging 3 books means pick one and arrange the rest — which itself means pick one and arrange the rest — until zero books left, which has exactly one arrangement.",
+      "effectivenessScore": 91,
+      "whyThisExists": "Recursion exists because many problems contain smaller versions of themselves — from Russian nesting dolls to tree structures to the Fibonacci sequence that appeared in ancient Indian mathematics.",
+      "createdAt": "2026-07-07T12:35:15.215Z",
+      "updatedAt": "2026-07-07T12:35:15.215Z"
+    },
+    {
+      "_id": "547fda20-2cc7-4925-be19-d3a3bf26b24b",
+      "order": 36,
+      "phase": 7,
+      "title": "Compact Squares Generator",
+      "difficulty": "Builder",
+      "concepts": [
+        "list comprehensions",
+        "lambda",
+        "functional"
+      ],
+      "context": "A learner has a list of numbers and wants the square of each one, written in one expressive line.",
+      "prompt": "Instead of writing a loop that creates an empty list and appends to it, what shorter pattern would produce the squares in a single expression?",
+      "objectives": [
+        "Transform items inline",
+        "Use comprehension syntax",
+        "Map input to output compactly"
+      ],
+      "sampleReasoning": "I want to transform each number to its square and collect results — a list comprehension reads like the mathematical idea itself: [x*x for x in numbers].",
+      "effectivenessScore": 90,
+      "whyThisExists": "List comprehensions exist because creating one collection from another is so common that Python made it a first-class expression — from ancient tally transformations to modern ETL pipelines, mapping is universal.",
+      "createdAt": "2026-07-07T12:35:15.215Z",
+      "updatedAt": "2026-07-07T12:35:15.215Z"
+    },
+    {
+      "_id": "6c3b82fa-c13a-4c63-b424-d389b9de0f11",
+      "order": 37,
+      "phase": 7,
+      "title": "PyBe Toolkit Module",
+      "difficulty": "Builder",
+      "concepts": [
+        "modules",
+        "imports",
+        "packages"
+      ],
+      "context": "PyBe's helper functions (score calculator, feedback formatter, name normalizer) are all in one giant file. Different features need different helpers.",
+      "prompt": "What would you create to organise these helpers into separate files so the welcome screen only loads the greeting helpers and not the score logic?",
+      "objectives": [
+        "Split code into modules",
+        "Import specific functions",
+        "Understand namespace separation"
+      ],
+      "sampleReasoning": "I would put each group of related helpers in its own file (module) and import only the ones I need in each part of the app.",
+      "effectivenessScore": 89,
+      "whyThisExists": "Modules exist because a single file holding everything becomes unmanageable — from ancient libraries organising scrolls by topic to modern npm packages, modularity is how human-scale code stays navigable.",
+      "createdAt": "2026-07-07T12:35:15.215Z",
+      "updatedAt": "2026-07-07T12:35:15.215Z"
+    },
+    {
+      "_id": "8d67472c-3094-4e0b-997b-73ba5b310545",
+      "order": 38,
+      "phase": 7,
+      "title": "Logging Every Call",
+      "difficulty": "Builder",
+      "concepts": [
+        "decorators",
+        "functions",
+        "wrappers"
+      ],
+      "context": "A learner wants to know every time a certain function is called — without editing the function itself. They just need a log line before and after it runs.",
+      "prompt": "How would you wrap the function so that logging happens automatically whenever it is used, without changing its original code?",
+      "objectives": [
+        "Wrap a function with extra behaviour",
+        "Run code before and after target",
+        "Understand decorator as function transformer"
+      ],
+      "sampleReasoning": "I would create a wrapper function that logs before and after calling the original function, and replace the original with the wrapped version.",
+      "effectivenessScore": 88,
+      "whyThisExists": "Decorators exist because cross-cutting concerns like logging, timing, and permissions should not be mixed into every function — from ancient scribes adding marginal notes to modern middleware stacks, separation of concerns is timeless.",
+      "createdAt": "2026-07-07T12:35:15.215Z",
+      "updatedAt": "2026-07-07T12:35:15.215Z"
+    },
+    {
+      "_id": "f7871d8d-37ae-4621-b3db-7ceb4db56f5b",
+      "order": 39,
+      "phase": 7,
+      "title": "Infinite Number Stream",
+      "difficulty": "Builder",
+      "concepts": [
+        "generators",
+        "iterators",
+        "yield"
+      ],
+      "context": "A learner wants to generate even numbers on demand — but storing a million evens in memory is wasteful when they only need the first five right now.",
+      "prompt": "How would you produce each even number one at a time only when asked, without precomputing the entire sequence?",
+      "objectives": [
+        "Lazy production of values",
+        "Use yield instead of return",
+        "Iterate without storing all values"
+      ],
+      "sampleReasoning": "I would use a generator that produces each even number on the fly using yield, so the caller gets values one at a time without storing the whole list.",
+      "effectivenessScore": 90,
+      "whyThisExists": "Generators exist because not all data fits in memory — from ancient scribes reading scrolls one section at a time to modern streaming services handling petabytes, lazy evaluation is how we handle the infinite.",
+      "createdAt": "2026-07-07T12:35:15.215Z",
+      "updatedAt": "2026-07-07T12:35:15.215Z"
+    },
+    {
+      "_id": "06853168-56c2-4fa5-b889-bcb5da264dda",
+      "order": 40,
+      "phase": 7,
+      "title": "Safe File Handler",
+      "difficulty": "Builder",
+      "concepts": [
+        "context managers",
+        "with statement",
+        "resource management"
+      ],
+      "context": "A learner opens a file to write their project notes but sometimes forgets to close it, losing the last few lines of work.",
+      "prompt": "What pattern would guarantee the file is always closed — even if the program crashes mid-write — without the learner remembering to close it manually?",
+      "objectives": [
+        "Acquire a resource",
+        "Use it safely",
+        "Auto-cleanup regardless of errors"
+      ],
+      "sampleReasoning": "Use a with block that opens the file, lets me write inside the block, and automatically closes it when the block ends — even if something goes wrong.",
+      "effectivenessScore": 91,
+      "whyThisExists": "Context managers exist because manual resource cleanup is error-prone — from ancient aqueduct sluice gates that closed automatically to modern database connection pools, automatic cleanup prevents leaks.",
+      "createdAt": "2026-07-07T12:35:15.215Z",
+      "updatedAt": "2026-07-07T12:35:15.215Z"
     }
   ],
   "sessions": [
     {
-      "_id": "26f49f62-5233-4d85-9dcc-8065e4c319a2",
-      "learnerName": "Test",
-      "scenario": "d8c44fae-ce6f-4a6e-8ae7-2d6361930f99",
-      "reasoning": "I would store the bag weight in a variable with a clear name so I can remember it later",
-      "promptText": "Explain step by step why variables were invented and how they evolved",
+      "_id": "ce0b5a26-b2bb-4166-a4d3-ba7b35a8ba40",
+      "learnerName": "Guest",
+      "scenario": "9ed6cb67-aaff-4a50-9571-44ea2656dd73",
+      "reasoning": "A class defines the blueprint for a student with name and grade. Each actual student is an object created from that class using the constructor. This is OOP because I am grouping related data into one entity.",
+      "promptText": "Show me how to create a Student class with name and grade attributes, then create two students and print their details.",
       "abstractionMap": [
         {
-          "pattern": "Sequential thinking",
-          "pythonConcept": "statements and variables",
-          "explanation": "You described a step-by-step solution. Python starts by representing those steps as statements."
-        }
-      ],
-      "generatedCode": "# From your initial reasoning to this Python solution\nscenario = \"Bag Weight Label\"\nreasoning = \"Break the situation into clear steps\"\nprint(scenario)\nprint(reasoning)\n# Every algorithm starts with a human need",
-      "codeExplanation": "Your natural thinking evolved into Python structure: Sequential thinking → statements and variables. This is the same journey from initial human need to future algorithm — understanding why, not just how.",
-      "promptScore": 70,
-      "promptFeedback": [
-        "Include an example input or output to make the prompt testable.",
-        "Name the Python concept you think may apply."
-      ],
-      "reflection": "I understand why naming values was the first step toward programming",
-      "misconceptions": [],
-      "masterySignals": [
-        "Mapped: sequential thinking → statements and variables",
-        "You are thinking like an engineer — connecting needs to abstractions"
-      ],
-      "createdAt": "2026-07-07T05:26:43.846Z",
-      "updatedAt": "2026-07-07T05:26:43.846Z"
-    },
-    {
-      "_id": "4a921528-d646-45c5-a9cb-05c8ca4250bb",
-      "learnerName": "Guest learner",
-      "scenario": "ba87c2c1-89c4-4a90-9b55-7edc6658ff35",
-      "reasoning": "add both of them ",
-      "promptText": "..",
-      "abstractionMap": [
+          "keywords": [
+            "repeat",
+            "again",
+            "each",
+            "every",
+            "loop"
+          ],
+          "pattern": "Repetition",
+          "pythonConcept": "for / while loops",
+          "explanation": "Your reasoning repeats an action — the same need that drove early automation. Loops turn that repetition into concise, executable code."
+        },
         {
-          "pattern": "Sequential thinking",
-          "pythonConcept": "statements and variables",
-          "explanation": "You described a step-by-step solution. Python starts by representing those steps as statements."
+          "keywords": [
+            "list",
+            "items",
+            "collection",
+            "group",
+            "many"
+          ],
+          "pattern": "Collection handling",
+          "pythonConcept": "lists and dictionaries",
+          "explanation": "You grouped multiple values. Collections were invented the moment humans needed to manage more than one thing at a time."
+        },
+        {
+          "keywords": [
+            "class",
+            "blueprint",
+            "object",
+            "instance",
+            "attribute",
+            "self"
+          ],
+          "pattern": "Object-oriented design",
+          "pythonConcept": "classes and objects",
+          "explanation": "You are modelling real-world entities as objects with attributes. OOP is how we represent complex systems — from library catalogues to game engines — by defining blueprints and creating instances."
         }
       ],
-      "generatedCode": "# From your initial reasoning to this Python solution\nscenario = \"Two Snack Prices\"\nreasoning = \"Break the situation into clear steps\"\nprint(scenario)\nprint(reasoning)\n# Every algorithm starts with a human need",
-      "codeExplanation": "Your natural thinking evolved into Python structure: Sequential thinking → statements and variables. This is the same journey from initial human need to future algorithm — understanding why, not just how.",
-      "promptScore": 35,
+      "generatedCode": "class Student:\n    def __init__(self, name, grade):\n        self.name = name\n        self.grade = grade\n\n    def describe(self):\n        return f\"{self.name} is in grade {self.grade}\"\n\ns = Student(\"Kavya\", 7)\nprint(s.describe())  # Kavya is in grade 7",
+      "codeExplanation": "Your natural thinking evolved into Python structure: Repetition → for / while loops; Collection handling → lists and dictionaries; Object-oriented design → classes and objects. This is the same journey from initial human need to future algorithm — understanding why, not just how.",
+      "promptScore": 85,
       "promptFeedback": [
-        "Add more context about the situation and expected output.",
-        "Ask the AI to explain its reasoning, not just produce code.",
-        "Include an example input or output to make the prompt testable.",
-        "Name the Python concept you think may apply."
+        "Break your reasoning into steps — this mirrors how algorithms are structured.",
+        "Ask the AI to explain its reasoning, not just produce code."
       ],
       "reflection": "",
-      "misconceptions": [
-        "Reasoning is brief. Try naming the inputs, decision rule, and expected result."
-      ],
-      "masterySignals": [
-        "Mapped: sequential thinking → statements and variables"
-      ],
-      "createdAt": "2026-07-07T06:58:46.935Z",
-      "updatedAt": "2026-07-07T06:58:46.935Z"
-    },
-    {
-      "_id": "c20ebb48-b5aa-4584-8ac1-744c5c94120e",
-      "learnerName": "Test",
-      "scenario": "d8c44fae-ce6f-4a6e-8ae7-2d6361930f99",
-      "reasoning": "I would store the weight in a variable because I need to remember it later",
-      "promptText": "Explain why variables were created and how they evolved",
-      "abstractionMap": [
-        {
-          "pattern": "Sequential thinking",
-          "pythonConcept": "statements and variables",
-          "explanation": "You described a step-by-step solution. Python starts by representing those steps as statements."
-        }
-      ],
-      "generatedCode": "# From your initial reasoning to this Python solution\nscenario = \"Bag Weight Label\"\nreasoning = \"Break the situation into clear steps\"\nprint(scenario)\nprint(reasoning)\n# Every algorithm starts with a human need",
-      "codeExplanation": "Your natural thinking evolved into Python structure: Sequential thinking → statements and variables. This is the same journey from initial human need to future algorithm — understanding why, not just how.",
-      "promptScore": 70,
-      "promptFeedback": [
-        "Include an example input or output to make the prompt testable.",
-        "Name the Python concept you think may apply."
-      ],
-      "reflection": "I see how naming values was the first step",
       "misconceptions": [],
       "masterySignals": [
-        "Mapped: sequential thinking → statements and variables",
+        "Mapped: repetition → for / while loops",
+        "Mapped: collection handling → lists and dictionaries",
+        "Mapped: object-oriented design → classes and objects",
         "You are thinking like an engineer — connecting needs to abstractions"
       ],
-      "createdAt": "2026-07-07T08:47:33.841Z",
-      "updatedAt": "2026-07-07T08:47:33.841Z"
+      "createdAt": "2026-07-07T13:08:33.373Z",
+      "updatedAt": "2026-07-07T13:08:33.373Z"
     },
     {
-      "_id": "b87978e4-ad89-4201-877b-a9916a1753c3",
-      "learnerName": "Test",
-      "scenario": "d8c44fae-ce6f-4a6e-8ae7-2d6361930f99",
-      "reasoning": "test reasoning",
-      "promptText": "test prompt",
+      "_id": "1aa65b66-2e1e-4d2f-b830-f2c6e37cb634",
+      "learnerName": "Guest",
+      "scenario": "9ed6cb67-aaff-4a50-9571-44ea2656dd73",
+      "reasoning": "A class defines the blueprint for a student with name and grade. Each actual student is an object created from that class using the constructor.",
+      "promptText": "Show me how to create a Student class with name and grade attributes.",
       "abstractionMap": [
         {
-          "pattern": "Sequential thinking",
-          "pythonConcept": "statements and variables",
-          "explanation": "You described a step-by-step solution. Python starts by representing those steps as statements."
+          "keywords": [
+            "repeat",
+            "again",
+            "each",
+            "every",
+            "loop"
+          ],
+          "pattern": "Repetition",
+          "pythonConcept": "for / while loops",
+          "explanation": "Your reasoning repeats an action — the same need that drove early automation. Loops turn that repetition into concise, executable code."
+        },
+        {
+          "keywords": [
+            "class",
+            "blueprint",
+            "object",
+            "instance",
+            "attribute",
+            "self"
+          ],
+          "pattern": "Object-oriented design",
+          "pythonConcept": "classes and objects",
+          "explanation": "You are modelling real-world entities as objects with attributes. OOP is how we represent complex systems — from library catalogues to game engines — by defining blueprints and creating instances."
         }
       ],
-      "generatedCode": "# From your initial reasoning to this Python solution\nscenario = \"Bag Weight Label\"\nreasoning = \"Break the situation into clear steps\"\nprint(scenario)\nprint(reasoning)\n# Every algorithm starts with a human need",
-      "codeExplanation": "Your natural thinking evolved into Python structure: Sequential thinking → statements and variables. This is the same journey from initial human need to future algorithm — understanding why, not just how.",
-      "promptScore": 35,
+      "generatedCode": "class Student:\n    def __init__(self, name, grade):\n        self.name = name\n        self.grade = grade\n\n    def describe(self):\n        return f\"{self.name} is in grade {self.grade}\"\n\ns = Student(\"Kavya\", 7)\nprint(s.describe())  # Kavya is in grade 7",
+      "codeExplanation": "Your natural thinking evolved into Python structure: Repetition → for / while loops; Object-oriented design → classes and objects. This is the same journey from initial human need to future algorithm — understanding why, not just how.",
+      "promptScore": 76,
       "promptFeedback": [
-        "Add more context about the situation and expected output.",
-        "Ask the AI to explain its reasoning, not just produce code.",
-        "Include an example input or output to make the prompt testable.",
-        "Name the Python concept you think may apply."
+        "Break your reasoning into steps — this mirrors how algorithms are structured.",
+        "Explain why your approach works — the reasoning behind the reasoning builds algorithmic thinking.",
+        "Ask the AI to explain its reasoning, not just produce code."
       ],
-      "reflection": "test reflection",
-      "misconceptions": [
-        "Reasoning is brief. Try naming the inputs, decision rule, and expected result."
-      ],
+      "reflection": "",
+      "misconceptions": [],
       "masterySignals": [
-        "Mapped: sequential thinking → statements and variables"
+        "Mapped: repetition → for / while loops",
+        "Mapped: object-oriented design → classes and objects",
+        "You are thinking like an engineer — connecting needs to abstractions"
       ],
-      "createdAt": "2026-07-07T10:14:22.058Z",
-      "updatedAt": "2026-07-07T10:14:22.058Z"
+      "createdAt": "2026-07-07T13:21:43.461Z",
+      "updatedAt": "2026-07-07T13:21:43.461Z"
     },
     {
-      "_id": "96d491eb-ca0d-4600-afe1-069a8c9c4162",
-      "learnerName": "Guest learner",
-      "scenario": "e73e3cdb-7980-4314-bea8-78b4e95280ef",
-      "reasoning": "hi",
-      "promptText": "hi",
+      "_id": "2368338b-138a-4577-aa5f-f7470bc8b33f",
+      "learnerName": "Guest",
+      "scenario": "9ed6cb67-aaff-4a50-9571-44ea2656dd73",
+      "reasoning": "A class defines the blueprint for a student with name and grade. Each actual student is an object created from that class using the constructor. This is OOP because I'm grouping related data into one entity.",
+      "promptText": "Show me how to create a Student class with name and grade attributes, then create two students and print their details.",
       "abstractionMap": [
         {
-          "pattern": "Sequential thinking",
-          "pythonConcept": "statements and variables",
-          "explanation": "You described a step-by-step solution. Python starts by representing those steps as statements."
+          "keywords": [
+            "repeat",
+            "again",
+            "each",
+            "every",
+            "loop"
+          ],
+          "pattern": "Repetition",
+          "pythonConcept": "for / while loops",
+          "explanation": "Your reasoning repeats an action — the same need that drove early automation. Loops turn that repetition into concise, executable code."
+        },
+        {
+          "keywords": [
+            "list",
+            "items",
+            "collection",
+            "group",
+            "many"
+          ],
+          "pattern": "Collection handling",
+          "pythonConcept": "lists and dictionaries",
+          "explanation": "You grouped multiple values. Collections were invented the moment humans needed to manage more than one thing at a time."
+        },
+        {
+          "keywords": [
+            "class",
+            "blueprint",
+            "object",
+            "instance",
+            "attribute",
+            "self"
+          ],
+          "pattern": "Object-oriented design",
+          "pythonConcept": "classes and objects",
+          "explanation": "You are modelling real-world entities as objects with attributes. OOP is how we represent complex systems — from library catalogues to game engines — by defining blueprints and creating instances."
         }
       ],
-      "generatedCode": "# From your initial reasoning to this Python solution\nscenario = \"Water Bottle Reminder\"\nreasoning = \"Break the situation into clear steps\"\nprint(scenario)\nprint(reasoning)\n# Every algorithm starts with a human need",
-      "codeExplanation": "Your natural thinking evolved into Python structure: Sequential thinking → statements and variables. This is the same journey from initial human need to future algorithm — understanding why, not just how.",
-      "promptScore": 35,
+      "generatedCode": "class Student:\n    def __init__(self, name, grade):\n        self.name = name\n        self.grade = grade\n\n    def describe(self):\n        return f\"{self.name} is in grade {self.grade}\"\n\ns = Student(\"Kavya\", 7)\nprint(s.describe())  # Kavya is in grade 7",
+      "codeExplanation": "Your natural thinking evolved into Python structure: Repetition → for / while loops; Collection handling → lists and dictionaries; Object-oriented design → classes and objects. This is the same journey from initial human need to future algorithm — understanding why, not just how.",
+      "promptScore": 85,
       "promptFeedback": [
-        "Add more context about the situation and expected output.",
-        "Ask the AI to explain its reasoning, not just produce code.",
-        "Include an example input or output to make the prompt testable.",
-        "Name the Python concept you think may apply."
+        "Break your reasoning into steps — this mirrors how algorithms are structured.",
+        "Ask the AI to explain its reasoning, not just produce code."
       ],
-      "reflection": "hi",
-      "misconceptions": [
-        "Reasoning is brief. Try naming the inputs, decision rule, and expected result."
-      ],
+      "reflection": "",
+      "misconceptions": [],
       "masterySignals": [
-        "Mapped: sequential thinking → statements and variables"
+        "Mapped: repetition → for / while loops",
+        "Mapped: collection handling → lists and dictionaries",
+        "Mapped: object-oriented design → classes and objects",
+        "You are thinking like an engineer — connecting needs to abstractions"
       ],
-      "createdAt": "2026-07-07T10:20:12.023Z",
-      "updatedAt": "2026-07-07T10:20:12.023Z"
+      "createdAt": "2026-07-07T17:26:00.534Z",
+      "updatedAt": "2026-07-07T17:26:00.534Z"
     },
     {
-      "_id": "d9447c74-3e7e-44f4-8b73-bf5812323f0b",
-      "learnerName": "Guest learner",
-      "scenario": "d8c44fae-ce6f-4a6e-8ae7-2d6361930f99",
-      "reasoning": "hi",
-      "promptText": "hi",
+      "_id": "c1e5bc9c-4ec6-481e-a7d5-ad0db18d59c0",
+      "learnerName": "Guest",
+      "scenario": "9ed6cb67-aaff-4a50-9571-44ea2656dd73",
+      "reasoning": "A class defines the blueprint for a student with name and grade. Each actual student is an object created from that class using the constructor. This is OOP because I am grouping related data into one entity.",
+      "promptText": "Show me how to create a Student class with name and grade attributes, then create two students and print their details.",
       "abstractionMap": [
         {
-          "pattern": "Sequential thinking",
-          "pythonConcept": "statements and variables",
-          "explanation": "You described a step-by-step solution. Python starts by representing those steps as statements."
+          "keywords": [
+            "repeat",
+            "again",
+            "each",
+            "every",
+            "loop"
+          ],
+          "pattern": "Repetition",
+          "pythonConcept": "for / while loops",
+          "explanation": "Your reasoning repeats an action — the same need that drove early automation. Loops turn that repetition into concise, executable code."
+        },
+        {
+          "keywords": [
+            "list",
+            "items",
+            "collection",
+            "group",
+            "many"
+          ],
+          "pattern": "Collection handling",
+          "pythonConcept": "lists and dictionaries",
+          "explanation": "You grouped multiple values. Collections were invented the moment humans needed to manage more than one thing at a time."
+        },
+        {
+          "keywords": [
+            "class",
+            "blueprint",
+            "object",
+            "instance",
+            "attribute",
+            "self"
+          ],
+          "pattern": "Object-oriented design",
+          "pythonConcept": "classes and objects",
+          "explanation": "You are modelling real-world entities as objects with attributes. OOP is how we represent complex systems — from library catalogues to game engines — by defining blueprints and creating instances."
         }
       ],
-      "generatedCode": "# From your initial reasoning to this Python solution\nscenario = \"Bag Weight Label\"\nreasoning = \"Break the situation into clear steps\"\nprint(scenario)\nprint(reasoning)\n# Every algorithm starts with a human need",
-      "codeExplanation": "Your natural thinking evolved into Python structure: Sequential thinking → statements and variables. This is the same journey from initial human need to future algorithm — understanding why, not just how.",
-      "promptScore": 35,
+      "generatedCode": "class Student:\n    def __init__(self, name, grade):\n        self.name = name\n        self.grade = grade\n\n    def describe(self):\n        return f\"{self.name} is in grade {self.grade}\"\n\ns = Student(\"Kavya\", 7)\nprint(s.describe())  # Kavya is in grade 7",
+      "codeExplanation": "Your natural thinking evolved into Python structure: Repetition → for / while loops; Collection handling → lists and dictionaries; Object-oriented design → classes and objects. This is the same journey from initial human need to future algorithm — understanding why, not just how.",
+      "promptScore": 85,
       "promptFeedback": [
-        "Add more context about the situation and expected output.",
-        "Ask the AI to explain its reasoning, not just produce code.",
-        "Include an example input or output to make the prompt testable.",
-        "Name the Python concept you think may apply."
+        "Break your reasoning into steps — this mirrors how algorithms are structured.",
+        "Ask the AI to explain its reasoning, not just produce code."
       ],
-      "reflection": "hi",
-      "misconceptions": [
-        "Reasoning is brief. Try naming the inputs, decision rule, and expected result."
-      ],
+      "reflection": "",
+      "misconceptions": [],
       "masterySignals": [
-        "Mapped: sequential thinking → statements and variables"
+        "Mapped: repetition → for / while loops",
+        "Mapped: collection handling → lists and dictionaries",
+        "Mapped: object-oriented design → classes and objects",
+        "You are thinking like an engineer — connecting needs to abstractions"
       ],
-      "createdAt": "2026-07-07T10:41:48.885Z",
-      "updatedAt": "2026-07-07T10:41:48.885Z"
+      "createdAt": "2026-07-07T17:26:09.406Z",
+      "updatedAt": "2026-07-07T17:26:09.406Z"
+    },
+    {
+      "_id": "fe69cf7d-ae1f-460f-9e40-4918796061e2",
+      "learnerName": "Guest",
+      "scenario": "9ed6cb67-aaff-4a50-9571-44ea2656dd73",
+      "reasoning": "A class defines the blueprint for a student with name and grade. Each actual student is an object created from that class using the constructor. This is OOP because I am grouping related data into one entity.",
+      "promptText": "Show me how to create a Student class with name and grade attributes, then create two students.",
+      "abstractionMap": [
+        {
+          "keywords": [
+            "repeat",
+            "again",
+            "each",
+            "every",
+            "loop"
+          ],
+          "pattern": "Repetition",
+          "pythonConcept": "for / while loops",
+          "explanation": "Your reasoning repeats an action — the same need that drove early automation. Loops turn that repetition into concise, executable code."
+        },
+        {
+          "keywords": [
+            "list",
+            "items",
+            "collection",
+            "group",
+            "many"
+          ],
+          "pattern": "Collection handling",
+          "pythonConcept": "lists and dictionaries",
+          "explanation": "You grouped multiple values. Collections were invented the moment humans needed to manage more than one thing at a time."
+        },
+        {
+          "keywords": [
+            "class",
+            "blueprint",
+            "object",
+            "instance",
+            "attribute",
+            "self"
+          ],
+          "pattern": "Object-oriented design",
+          "pythonConcept": "classes and objects",
+          "explanation": "You are modelling real-world entities as objects with attributes. OOP is how we represent complex systems — from library catalogues to game engines — by defining blueprints and creating instances."
+        }
+      ],
+      "generatedCode": "class Student:\n    def __init__(self, name, grade):\n        self.name = name\n        self.grade = grade\n\n    def describe(self):\n        return f\"{self.name} is in grade {self.grade}\"\n\ns = Student(\"Kavya\", 7)\nprint(s.describe())  # Kavya is in grade 7",
+      "codeExplanation": "Your natural thinking evolved into Python structure: Repetition → for / while loops; Collection handling → lists and dictionaries; Object-oriented design → classes and objects. This is the same journey from initial human need to future algorithm — understanding why, not just how.",
+      "promptScore": 81,
+      "promptFeedback": [
+        "Break your reasoning into steps — this mirrors how algorithms are structured.",
+        "Ask the AI to explain its reasoning, not just produce code."
+      ],
+      "reflection": "",
+      "misconceptions": [],
+      "masterySignals": [
+        "Mapped: repetition → for / while loops",
+        "Mapped: collection handling → lists and dictionaries",
+        "Mapped: object-oriented design → classes and objects",
+        "You are thinking like an engineer — connecting needs to abstractions"
+      ],
+      "createdAt": "2026-07-07T17:27:48.335Z",
+      "updatedAt": "2026-07-07T17:27:48.335Z"
     }
   ]
 }

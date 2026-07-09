@@ -20,7 +20,7 @@ router.post('/', async (req, res, next) => {
 
     const abstractionMap = engine.mapReasoning(req.body.reasoning);
     const generatedCode = engine.generateCode(scenario, abstractionMap);
-    const prompt = engine.evaluatePrompt(req.body.promptText);
+    const prompt = engine.evaluatePrompt({ reasoning: req.body.reasoning, promptText: req.body.promptText, scenario });
     const session = await store.addSession({
       learnerName: req.body.learnerName || 'Guest learner',
       scenario: scenario._id,

@@ -50,7 +50,7 @@ async function listScenarios(filters = {}) {
       item.concepts.some((concept) => concept.toLowerCase().includes(query))
     ));
   }
-  return scenarios.sort((a, b) => (b.effectivenessScore || 0) - (a.effectivenessScore || 0));
+  return scenarios.sort((a, b) => (a.order || 999) - (b.order || 999));
 }
 
 async function getScenario(id) {
